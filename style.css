@@ -77,3 +77,30 @@ body{background:#080b12;overflow-x:hidden}
 @media(max-width:950px){.hero-showcase{right:3%;width:35vw;height:390px;opacity:.8}.hero-content{max-width:62%}.hero h1{font-size:clamp(68px,9vw,108px)}}
 @media(max-width:650px){.hero{min-height:760px}.hero-content{max-width:100%;padding-bottom:185px}.hero-showcase{right:7%;top:auto;bottom:82px;width:220px;height:180px;padding:12px;opacity:.78;transform:none}.showcase-emblem{font-size:80px;letter-spacing:-5px}.showcase-caption strong{font-size:20px}.showcase-bottom{font-size:6px;gap:5px}.showcase-top{font-size:6px}.hero-side{display:none}.hero-bottom{font-size:7px}.city-ticker{height:46px}.ticker-track{font-size:12px;gap:20px}.hero-highlights{max-width:300px}.hero:before{background:linear-gradient(90deg,rgba(7,10,17,.94),rgba(7,10,17,.48))}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* MEMORY-FIRST BRAND EXPERIENCE */
+.memory-hook{position:relative;min-height:540px;display:flex;align-items:center;overflow:hidden;background:#090b12;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08)}
+.memory-backdrop{position:absolute;inset:0;background:radial-gradient(ellipse at 78% 48%,rgba(240,68,82,.23),transparent 34%),linear-gradient(110deg,#090b12 0%,#111827 52%,#1b1019 100%)}
+.memory-backdrop:before{content:"";position:absolute;inset:0;opacity:.2;background:linear-gradient(90deg,transparent 49.8%,rgba(255,255,255,.15) 50%,transparent 50.2%),linear-gradient(0deg,transparent 49.8%,rgba(255,255,255,.12) 50%,transparent 50.2%);background-size:64px 64px;mask-image:linear-gradient(90deg,transparent,black)}
+.memory-backdrop:after{content:"NSRP";position:absolute;right:3%;top:50%;transform:translateY(-55%);font:900 clamp(180px,35vw,480px)/.8 'Barlow Condensed',sans-serif;letter-spacing:-.07em;color:rgba(255,255,255,.025);-webkit-text-stroke:1px rgba(255,255,255,.06)}
+.memory-inner{position:relative;z-index:1;width:min(1100px,88%);margin:0 auto;padding:90px 0}
+.memory-kicker{display:flex;align-items:center;gap:10px;font-size:9px;letter-spacing:2.4px;color:#c4c9d4;font-weight:900;margin-bottom:34px}.memory-kicker i{width:7px;height:7px;border-radius:50%;background:#f04452;box-shadow:0 0 16px #f04452}
+.memory-line{margin:0;font:900 clamp(38px,7vw,88px)/.94 'Barlow Condensed',sans-serif;letter-spacing:-1px;color:#f4f5f8}.memory-line span{color:#9299a8}.memory-red{color:#f04452;text-shadow:0 8px 45px rgba(240,68,82,.18)}
+.memory-copy{max-width:490px;color:#aeb6c5;font-size:14px;line-height:1.9;margin:28px 0 24px}
+.memory-link{display:inline-flex;align-items:center;gap:22px;color:white;font-size:9px;letter-spacing:1.7px;font-weight:900;text-decoration:none;border-bottom:1px solid #f04452;padding:0 0 12px;transition:gap .25s}.memory-link:hover{gap:32px}.memory-link b{color:#f04452;font-size:17px}
+.memory-index{position:absolute;right:6%;bottom:28px;color:#f04452;font-size:8px;font-weight:900;letter-spacing:1.5px}.memory-index span{color:#778091}
+.paths-section{padding-top:110px;padding-bottom:110px}
+.path-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:42px}
+.path-card{min-height:340px;padding:26px;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;background:#111722;border:1px solid rgba(255,255,255,.09);transition:transform .35s,border-color .35s,box-shadow .35s}
+.path-card:before{content:"";position:absolute;inset:0;opacity:.85;pointer-events:none}
+.path-law:before{background:radial-gradient(ellipse at 90% 10%,rgba(66,126,199,.22),transparent 55%),linear-gradient(145deg,transparent,#101725)}
+.path-life:before{background:radial-gradient(ellipse at 90% 10%,rgba(48,180,144,.18),transparent 55%),linear-gradient(145deg,transparent,#101b1b)}
+.path-shadow:before{background:radial-gradient(ellipse at 90% 10%,rgba(240,68,82,.22),transparent 55%),linear-gradient(145deg,transparent,#1b111a)}
+.path-card>*{position:relative}.path-card:hover{transform:translateY(-8px);border-color:rgba(240,68,82,.5);box-shadow:0 25px 55px rgba(0,0,0,.28)}
+.path-no{font-size:8px;letter-spacing:1.7px;color:#9ba5b5;font-weight:900}
+.path-glyph{margin-top:35px;width:48px;height:48px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.18);border-radius:50%;font-size:22px;color:#f04452;background:rgba(255,255,255,.035)}
+.path-card h3{font:900 38px/.9 'Barlow Condensed',sans-serif;margin:23px 0 10px;color:#f5f6f8}
+.path-card p{font-size:11px;line-height:1.8;color:#aeb6c5;max-width:260px;margin:0 0 24px}
+.path-card a{margin-top:auto;font-size:8px;letter-spacing:1.2px;font-weight:900;color:#f07881;text-decoration:none}
+.path-disclaimer{font-size:9px;color:#747e8e;margin-top:18px}
+@media(max-width:760px){.memory-hook{min-height:440px}.memory-inner{padding:75px 0}.memory-index{font-size:6px;right:5%;bottom:17px}.path-grid{grid-template-columns:1fr}.path-card{min-height:270px}.paths-section{padding-top:75px;padding-bottom:75px}}
