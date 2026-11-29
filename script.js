@@ -27,3 +27,32 @@ if ('IntersectionObserver' in window) {
 } else {
   revealGroups.forEach(group => group.classList.add('is-visible'));
 }
+
+
+/* Share the game with friends */
+const shareButton = document.getElementById('shareGame');
+const shareNote = document.getElementById('shareNote');
+if (shareButton) {
+  shareButton.addEventListener('click', async () => {
+    const shareData = {
+      title: 'National Street RP',
+      text: 'One city. Infinite stories. Come discover National Street RP with me!',
+      url: 'https://ahhsjdjsjsh.github.io/National-Street-RP-Website/'
+    };
+    try {
+      if (navigator.share) {
+        await navigator.share(shareData);
+        if (shareNote) shareNote.textContent = 'Thanks for inviting your crew. See you in the city!';
+      } else if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(shareData.text + ' ' + shareData.url);
+        if (shareNote) shareNote.textContent = 'Invite link copied. Send it to your friends!';
+      } else {
+        if (shareNote) shareNote.textContent = shareData.url;
+      }
+    } catch (error) {
+      if (error && error.name !== 'AbortError' && shareNote) {
+        shareNote.textContent = 'Copy the website address and invite your friends: ' + shareData.url;
+      }
+    }
+  });
+}
