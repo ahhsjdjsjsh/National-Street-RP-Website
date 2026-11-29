@@ -56,3 +56,9 @@ if (shareButton) {
     }
   });
 }
+
+
+/* Add a short signature entrance only on first page load; keep reduced-motion users comfortable. */
+if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.documentElement.classList.add('nsrp-motion-ready');
+}
