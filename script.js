@@ -13,3 +13,17 @@ nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
   toggle.textContent = '☰';
 }));
 document.getElementById('year').textContent = new Date().getFullYear();
+const revealGroups = document.querySelectorAll('.reveal-group');
+if ('IntersectionObserver' in window) {
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealGroups.forEach(group => revealObserver.observe(group));
+} else {
+  revealGroups.forEach(group => group.classList.add('is-visible'));
+}
