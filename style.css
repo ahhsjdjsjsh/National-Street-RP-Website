@@ -104,3 +104,29 @@ body{background:#080b12;overflow-x:hidden}
 .path-card a{margin-top:auto;font-size:8px;letter-spacing:1.2px;font-weight:900;color:#f07881;text-decoration:none}
 .path-disclaimer{font-size:9px;color:#747e8e;margin-top:18px}
 @media(max-width:760px){.memory-hook{min-height:440px}.memory-inner{padding:75px 0}.memory-index{font-size:6px;right:5%;bottom:17px}.path-grid{grid-template-columns:1fr}.path-card{min-height:270px}.paths-section{padding-top:75px;padding-bottom:75px}}
+
+
+/* FIRST-IMPRESSION UPGRADE */
+.hero{
+  background-image:
+    linear-gradient(90deg,rgba(5,8,14,.97) 0%,rgba(5,8,14,.86) 42%,rgba(5,8,14,.48) 100%),
+    linear-gradient(0deg,rgba(5,8,14,.62),transparent 45%),
+    url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=2200&q=88');
+  background-size:cover;
+  background-position:center 48%;
+}
+.hero:before{background:linear-gradient(90deg,rgba(5,8,14,.72),rgba(5,8,14,.2) 75%,rgba(5,8,14,.08))}
+.hero h1{max-width:700px;text-wrap:balance}
+.hero-promise{margin-top:20px;font:800 clamp(17px,2.5vw,25px)/1 'Barlow Condensed',sans-serif;letter-spacing:2px;color:#f5f6f8}
+.hero-promise span{color:#ff6975}
+.memory-hook{background-image:linear-gradient(90deg,rgba(5,8,14,.96),rgba(5,8,14,.72)),url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1800&q=82');background-size:cover;background-position:center}
+.join-panel{background-image:linear-gradient(100deg,rgba(14,18,29,.97),rgba(14,18,29,.83)),url('https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1600&q=80');background-size:cover;background-position:center}
+.btn-share{border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.06);color:#fff;cursor:pointer;font:900 10px Inter,Arial,sans-serif;letter-spacing:1px}
+.btn-share:hover{border-color:#f04452;background:rgba(240,68,82,.15)}
+.share-note{font-size:11px;color:#aeb6c5;margin:20px 0 0}
+@media(max-width:650px){
+ .hero{background-position:58% center;min-height:790px}
+ .hero:before{background:linear-gradient(90deg,rgba(5,8,14,.9),rgba(5,8,14,.55)),linear-gradient(0deg,rgba(5,8,14,.55),transparent)}
+ .hero h1{font-size:clamp(64px,16vw,90px)}
+ .hero-promise{font-size:18px}
+}
